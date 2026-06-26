@@ -1,2 +1,2 @@
 # Cash-hand-
-No scam we are you to build things together 
+No scam we are here to build things together 
